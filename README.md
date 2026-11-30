@@ -227,27 +227,6 @@ Análises:
 
 ---
 
-# 📂 Estrutura do Repositório
-
-```text
-ecommerce-olist-sql-powerbi
-│
-├── README.md
-│
-├── sql
-│   └── scripts_completos_olist.txt
-│
-├── images
-│   ├── dashboard_executivo.png
-│   ├── dashboard_produtos.png
-│   └── dashboard_clientes.png
-│
-└── powerbi
-    └── ecommerce_olist.pbix
-```
-
----
-
 # 📚 Principais Aprendizados
 
 - Construção de Data Warehouse em camadas.
