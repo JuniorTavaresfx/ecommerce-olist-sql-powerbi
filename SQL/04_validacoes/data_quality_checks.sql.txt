@@ -1,0 +1,26 @@
+SELECT COUNT(*)
+FROM gold.fato_vendas;
+
+SELECT
+    SUM(price)
+AS receita_total
+FROM gold.fato_vendas;
+
+SELECT
+    COUNT(DISTINCT order_id)
+AS pedidos_unicos
+FROM gold.fato_vendas;
+
+SELECT
+    COUNT(DISTINCT customer_id)
+AS clientes_unicos
+FROM gold.fato_vendas;
+
+SELECT
+    COUNT(DISTINCT customer_id)
+        AS customer_id_unico,
+
+    COUNT(DISTINCT customer_unique_id)
+        AS customer_unique_id_unico
+
+FROM gold.dim_cliente;
